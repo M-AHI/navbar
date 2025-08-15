@@ -9,7 +9,7 @@
 <body>
     <header>
         <div class="navbar">
-<div class="'logo"><a href="#">Web Dev Create</a></div>
+<div class="logo"><a href="#">Web Dev Create</a></div>
 
 
 <ul class="links">
@@ -40,7 +40,7 @@
 </div>
     </header>
     <main>
-        <sectionc id="hero">
+        <section id="hero">
             <h1>Welcome</h1>
             <p>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit. Quibusdam fuga omnis mollitia eveniet reiciendis quo quis sequi dignissimos obcaecati perferendis? Omnis quibusdam nisi animi in magni nulla atque ducimus dolores!</p>
 
@@ -48,13 +48,14 @@
         </section>
     </main>
     <script>
-        const toggle_btn=document.querySelector('.toggle_btn')
+        const toggleBtn=document.querySelector('.toggle_btn')
         const toggleBtnIcon= document.querySelector('.toggle_btn i')
         const dropDownMenu=document.querySelector('.dropdown_menu')
 
-        toggleBtn.onclick=functio(){
+        toggleBtn.onclick=function(){
             dropDownMenu.classList.toggle('open')
-            toggleBtnIcon.classList=isOpen
+            const isOpen = dropDownMenu.classList.contains('open')
+            toggleBtnIcon.className=isOpen
             ? 'fa-solid fa-xmark'
             :'fa-solid fa-bars'
         }
